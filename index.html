@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#040812">
+  <meta name="description" content="Kareem Abdelaziz, a Flutter developer. See my mobile app demos, my work on PayLink, and the code behind my projects.">
+  <title>Kareem Abdelaziz | Flutter Developer</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kareem Abdelaziz | Flutter Developer">
+  <meta property="og:description" content="Explore my Flutter apps, software engineering projects and the code behind them.">
+  <meta property="og:url" content="https://kzizo.github.io/">
+  <meta property="og:image" content="https://kzizo.github.io/assets/share-icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Blue code brackets on a dark background">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://kzizo.github.io/">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/dm-700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/orbit.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap mast">
+      <a class="identity" href="#top"><img src="assets/CodeXml.svg" width="37" height="37" alt="">Kareem Abdelaziz</a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#top" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="social">
+        <a href="https://github.com/kzizo" aria-label="GitHub profile" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="icon github"></i></a>
+        <a href="https://www.linkedin.com/in/kareem-abdelaziz-343419310" aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="icon linkedin"></i></a>
+      </div>
+      <button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><i class="icon menu"></i></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="welcome">
+      <div class="wrap stage">
+        <div class="drawing" aria-hidden="true">
+          <div class="astronaut">
+            <img src="assets/orbit.webp" fetchpriority="high" width="1536" height="1024" alt="">
+            <canvas class="hands" width="480" height="276"></canvas>
+            <div class="terminal"><span class="cmd">flutter run</span><span class="caret"></span></div>
+            <div class="reflection"></div>
+          </div>
+        </div>
+        <div class="intro">
+          <div class="intro-profile">
+            <div class="portrait"><img src="assets/kareem.jpg" alt="Kareem Abdelaziz" width="956" height="960" fetchpriority="high"></div>
+            <div class="availability">Available for work</div>
+          </div>
+          <h1 id="welcome">Hi, I’m Kareem.<br><span>Flutter Developer</span></h1>
+          <p class="hook">What happens when curiosity meets a few thousand lines of code? <a href="#projects">Scroll down and find out.</a></p>
+          <div class="actions">
+            <a class="button primary" href="#projects"><i class="icon grid"></i>View projects</a>
+            <a class="button secondary" href="#contact"><i class="icon chat"></i>Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="work wrap" id="projects" aria-labelledby="selected">
+      <div class="work-heading">
+        <h2 id="selected">Selected projects<span>.</span></h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button data-filter="backend" aria-pressed="false">Backend</button>
+          <button data-filter="web" aria-pressed="false">Web</button>
+          <button data-filter="desktop" aria-pressed="false">Desktop</button>
+        </div>
+      </div>
+      <span class="visually-hidden" id="count" role="status"></span>
+      <div class="gallery">
+        <article data-kind="mobile" id="space">
+          <div class="art saturn" aria-hidden="true"></div>
+          <div class="copy">
+            <p class="tech">Flutter · Dart</p>
+            <h3>Space</h3>
+            <p>Browse the solar system, switch between planets and open a page about each one.</p>
+            <div class="row">
+              <button data-detail="space" aria-label="Watch the Space demo"><i class="icon play"></i>Watch demo</button>
+              <a href="https://github.com/kzizo/space" target="_blank" rel="noopener noreferrer" aria-label="Space source on GitHub"><i class="icon github"></i>Code</a>
+            </div>
+          </div>
+        </article>
+        <article data-kind="mobile" id="facebook">
+          <div class="art facebook" aria-hidden="true"></div>
+          <div class="copy">
+            <p class="tech">Flutter · Dart</p>
+            <h3>Facebook UI</h3>
+            <p>A Flutter UI exercise covering the splash screen, login and home feed, including stories and posts.</p>
+            <div class="row">
+              <button data-detail="facebook" aria-label="Watch the Facebook UI demo"><i class="icon play"></i>Watch demo</button>
+              <a href="https://github.com/kzizo/facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook UI source on GitHub"><i class="icon github"></i>Code</a>
+            </div>
+          </div>
+        </article>
+        <article data-kind="backend" id="paylink">
+          <div class="art paylink" aria-hidden="true"></div>
+          <div class="copy">
+            <p class="tech">C# · .NET · SQL Server</p>
+            <h3>PayLink</h3>
+            <p>My first backend project. I worked on accounts, wallets, fees and commissions for a team payment system.</p>
+            <div class="row">
+              <button data-detail="paylink" aria-label="Explore the PayLink case study"><i class="icon book"></i>Case study</button>
+              <a href="https://github.com/youstina42/PayLink-Project" target="_blank" rel="noopener noreferrer" aria-label="PayLink source on GitHub"><i class="icon github"></i>Code</a>
+            </div>
+          </div>
+        </article>
+        <article data-kind="web" id="edutask">
+          <div class="art school" aria-hidden="true"><img src="assets/edutask.jpg" alt="" width="1902" height="913" loading="lazy"></div>
+          <div class="copy">
+            <p class="tech">JavaScript · CSS · Django</p>
+            <h3>EduTask</h3>
+            <p>A school website where admins assign tasks and teachers track their progress.</p>
+            <div class="row">
+              <button data-detail="edutask" aria-label="Read about my role on EduTask"><i class="icon book"></i>My role</button>
+              <a href="https://github.com/MohamedTech98/School-Task-Assignment-website" target="_blank" rel="noopener noreferrer" aria-label="EduTask source on GitHub"><i class="icon github"></i>Code</a>
+            </div>
+          </div>
+        </article>
+        <article data-kind="desktop" id="audio">
+          <div class="art headphones" aria-hidden="true"></div>
+          <div class="copy">
+            <p class="tech">C++ · JUCE</p>
+            <h3>Desktop Audio Player</h3>
+            <p>A desktop player with playlist navigation, playback controls and audio mixing.</p>
+            <div class="row">
+              <button data-detail="audio" aria-label="Read about my role on Desktop Audio Player"><i class="icon book"></i>My role</button>
+              <a href="https://github.com/salmamohsen2006/Assignment-2-_OOP" target="_blank" rel="noopener noreferrer" aria-label="Audio player source on GitHub"><i class="icon github"></i>Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap profile" id="about" aria-labelledby="bio-title">
+      <div class="bio-head">
+        <h2 id="bio-title">About me<span>.</span></h2>
+        <div class="email">
+          <a href="mailto:kareem.zizo227@gmail.com">kareem.zizo227@gmail.com</a>
+          <button class="copy-address" type="button" title="Copy email address" aria-label="Copy email address" hidden><i aria-hidden="true"></i></button>
+          <span role="status" class="copy-status"></span>
+        </div>
+      </div>
+      <div class="bio">
+        <p>I’m Kareem Abdelaziz, a 20-year-old Flutter developer studying Information Systems at FCAI, Cairo University. I have a strong foundation in software engineering, SOLID principles, software architecture, design patterns, data structures, algorithms, and databases.</p>
+        <p>My problem-solving skills helped me contribute to <button class="inline-link" data-detail="paylink" data-scenario="repeat">PayLink</button>, where our team achieved <strong>680 passing automated tests</strong> and processed <strong>6,000 simulated payments in 60.19 seconds</strong> with zero financial discrepancies.</p>
+        <p>I’m also experienced in prompt engineering and passionate about building efficient, reliable, and maintainable software.</p>
+      </div>
+    </section>
+    <section class="wrap skills" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills<span>.</span></h2>
+      <dl>
+        <div><dt>Mobile development</dt><dd>Flutter, Dart, widgets, navigation</dd><dd><button data-detail="space">Space</button><button data-detail="facebook">Facebook UI</button></dd></div>
+        <div><dt>Software engineering</dt><dd>OOP, design patterns, test-driven development, Git</dd><dd><button data-detail="paylink">PayLink</button></dd></div>
+        <div><dt>Backend</dt><dd>C#, .NET, EF Core, SQL Server, Docker</dd><dd><button data-detail="paylink" data-scenario="repeat">PayLink tests</button></dd></div>
+        <div><dt>Web development</dt><dd>HTML, CSS, JavaScript, AJAX</dd><dd><button data-detail="edutask">EduTask</button></dd></div>
+        <div><dt>Desktop development</dt><dd>C++, JUCE</dd><dd><button data-detail="audio">Desktop Audio Player</button></dd></div>
+      </dl>
+    </section>
+    <section class="contact wrap" id="contact">
+      <div>
+        <h2>Get in touch<span>.</span></h2>
+        <p>Reach me by <a class="inline-link" href="mailto:kareem.zizo227@gmail.com">email</a> or send me a message on LinkedIn.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="https://www.linkedin.com/in/kareem-abdelaziz-343419310" target="_blank" rel="noopener noreferrer"><i class="icon linkedin"></i>LinkedIn</a>
+        <a class="button secondary" href="https://github.com/kzizo" target="_blank" rel="noopener noreferrer"><i class="icon github"></i>GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="identity" href="#top"><img width="30" height="30" alt="" src="assets/CodeXml.svg">Kareem Abdelaziz</a><a href="#top">Back to top</a></footer>
+  <dialog id="detail" aria-labelledby="project-title">
+    <div class="detail-head">
+      <h2 id="project-title"></h2>
+      <button aria-label="Close project" autofocus id="close"><i class="icon close"></i></button>
+    </div>
+    <div id="body"></div>
+  </dialog>
+  <template id="detail-space">
+    <p class="subtitle">Personal project · Flutter and Dart</p>
+    <p>I used a list of planets and a single index to keep the image and name together. You can cycle through the list in either direction and open the details for the planet you’re viewing.</p>
+    <div class="video" data-app="space"></div>
+    <div class="resources"><a href="https://github.com/kzizo/space/blob/main/Video.mp4">Demo on GitHub</a><a href="https://github.com/kzizo/space/blob/main/lib/modules/home/home.dart">Home screen code</a></div>
+  </template>
+  <template id="detail-facebook">
+    <p class="subtitle">Personal UI exercise · Flutter and Dart</p>
+    <p>I put the splash, login and feed screens together in Flutter. The feed gave me practice combining a horizontal row of stories, tabs and reusable post widgets inside a vertically scrolling page.</p>
+    <div class="video" data-app="facebook"></div>
+    <div class="resources"><a href="https://github.com/kzizo/facebook/blob/main/Video.mp4">Demo on GitHub</a><a href="https://github.com/kzizo/facebook/blob/main/lib/modules/home/facebook_home_screen.dart">Home screen code</a></div>
+  </template>
+  <template id="detail-paylink">
+    <p class="subtitle">Team project · C#, .NET, EF Core, SQL Server and Docker</p>
+    <div class="scenario" role="group" aria-label="Choose a wallet test">
+      <button data-test="bills" aria-pressed="true">Two bills at once</button>
+      <button data-test="repeat" aria-pressed="false">Repeat payment</button>
+    </div>
+    <div class="bills">
+    <h3>What if two payments hit the same wallet?</h3>
+    <p>I designed a test for a customer who has EGP 100 and tries to pay two bills at the same time. Each bill costs EGP 77.50 plus a fee of EGP 2.50. Either payment would fit, but the wallet can only cover one.</p>
+    <div class="example">
+      <div class="balance"><span>Wallet balance</span><strong>EGP 100.00</strong></div>
+      <div class="attempt"><span>Payment A</span><b>EGP 80.00</b><span>Ready</span></div>
+      <div class="attempt"><span>Payment B</span><b>EGP 80.00</b><span>Ready</span></div>
+      <button class="button primary" id="run">Try both payments</button>
+      <p role="status">Illustration of the test’s expected result.</p>
+    </div>
+    </div>
+    <div class="repeat" hidden>
+      <h3>Did that payment go through?</h3>
+      <p>Imagine paying a bill and getting no confirmation. I tested what happens when a retry succeeds and the same payment request arrives again. The bill is EGP 100 and the fee is EGP 10.</p>
+      <div class="example">
+        <div class="balance"><span>Available balance</span><strong>EGP 500.00</strong></div>
+        <div class="attempt"><span>On hold</span><b>EGP 0.00</b></div>
+        <div class="attempt"><span>Total charged</span><b>EGP 0.00</b></div>
+        <button class="button primary" id="retry">Simulate payment</button>
+        <p role="status">A simulation of my SQL Server integration test.</p>
+      </div>
+    </div>
+    <h3>My role on the team</h3>
+    <p>I was responsible for accounts, wallets, fees and commissions. I chose the Strategy pattern so we could change how we calculated a fee without rewriting the payment flow.</p>
+    <h3>How I directed the implementation</h3>
+    <p>PayLink was my first backend project. I broke the requirements into smaller tasks, defined the rules for each one and specified what the tests should prove. I directed AI tools to implement those rules in .NET. I reviewed the generated code and ran integration tests against SQL Server. One test checked that two payments arriving at the same time couldn’t spend the same money twice.</p>
+    <div class="resources"><a href="https://github.com/youstina42/PayLink-Project/blob/main/docs/reports/paylink-hard-case-infrastructure-results.md">Test results</a><a href="https://github.com/youstina42/PayLink-Project/blob/main/docs/reports/paylink-load-test.md">Load test report</a><a href="https://github.com/youstina42/PayLink-Project/commit/10c5fa52f9faf6b2a3eef3c8b6fe56640387d7e1">Concurrency fix</a><a href="https://github.com/youstina42/PayLink-Project/commit/81a53cf189c26f74dfda9a57eb4eab19738014f5">Integration tests</a><a href="https://github.com/youstina42/PayLink-Project/blob/main/docs/prompt-log.md">Team prompt log</a><a href="https://github.com/youstina42/PayLink-Project/commits/main/?author=kzizo">My commits</a></div>
+  </template>
+  <template id="detail-edutask">
+    <p class="subtitle">Team website · HTML, CSS, JavaScript, AJAX and Django</p>
+    <p>Our team built EduTask so administrators could assign work and teachers could keep track of it. I worked on the task editing page, its styling and JavaScript, and AJAX requests for the admin screens.</p>
+    <a href="assets/edutask.jpg" class="shot" aria-label="Open full EduTask screenshot"><img src="assets/edutask.jpg" width="1902" height="913" alt="EduTask home page"></a>
+    <div class="resources"><a href="https://github.com/MohamedTech98/School-Task-Assignment-website/commit/17622574a620354db18000bb24b9495f0b152915">Edit task code</a><a href="https://github.com/MohamedTech98/School-Task-Assignment-website/commit/2dec491e6c7222afb150eb6ac18e6aa12d202708">Admin AJAX</a><a href="https://github.com/MohamedTech98/School-Task-Assignment-website/commits/main/?author=kzizo">My commits</a></div>
+  </template>
+  <template id="detail-audio">
+    <p class="subtitle">Team project · C++ and JUCE</p>
+    <p>I worked on how a listener moves through a playlist. I added next and previous track controls, updated the volume and speed sliders, and improved the file chooser.</p>
+    <p>The player has separate classes for audio playback and the interface. I refactored methods in both as the controls changed.</p>
+    <div class="resources"><a href="https://github.com/salmamohsen2006/Assignment-2-_OOP/commit/28c20b9b3a3c50dbc07a68d95610c7a251915a00">Track navigation</a><a href="https://github.com/salmamohsen2006/Assignment-2-_OOP/commit/72c8e107717c09d9efac0c3ea91f51e332c1f818">Player controls</a><a href="https://github.com/salmamohsen2006/Assignment-2-_OOP/commits/main/?author=kzizo">My commits</a></div>
+  </template>
+</body>
+</html>
